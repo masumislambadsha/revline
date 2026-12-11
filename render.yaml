@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: revline-api
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: cd backend && npm install && npx prisma generate --config prisma7.config.ts
+    startCommand: cd backend && npm run start
+    healthCheckPath: /cars
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: OPENROUTER_API_KEY
+        sync: false
+      - key: OPENROUTER_CHAT_MODEL
+        sync: false
+      - key: OPENROUTER_FALLBACK_CHAT_MODELS
+        sync: false
+      - key: EMBEDDING_PROVIDER
+        value: local
+      - key: LOCAL_EMBEDDING_MODEL
+        value: Xenova/all-MiniLM-L6-v2
+      - key: MAX_DISTANCE
+        value: "0.6"
+      - key: TAVILY_API_KEY
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false

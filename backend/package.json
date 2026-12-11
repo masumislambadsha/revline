@@ -5,6 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "tsx watch src/server.ts",
+    "start": "tsx src/server.ts",
     "typecheck": "bunx tsc --noEmit",
     "seed": "bunx --bun prisma db seed --config prisma7.config.ts"
   },
