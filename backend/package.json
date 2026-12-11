@@ -36,6 +36,7 @@
     "@prisma/client": "7",
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
+    "apache-arrow": "^21.2.0",
     "better-sse": "^0.16.1",
     "cheerio": "^1.2.0",
     "cors": "^2.8.6",
